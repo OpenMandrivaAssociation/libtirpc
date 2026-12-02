@@ -10,10 +10,10 @@
 Summary:	Transport Independent RPC Library
 Name:		libtirpc
 Version:	1.3.7
-Release:	1
+Release:	2
 License:	SISSL and BSD
 Group:		System/Libraries
-Url:		https://sourceforge.net/projects/libtirpc
+Url:		https://sourceforge.net/projects/libtirpc/
 Source0:	http://downloads.sourceforge.net/libtirpc/%{name}-%{version}.tar.bz2
 Patch0:		libtirpc-no-Lusrlib.patch
 Patch2:		libtirpc-0.2.3-types.h.patch
